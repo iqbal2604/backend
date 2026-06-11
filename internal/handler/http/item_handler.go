@@ -2,8 +2,8 @@ package http
 
 import (
 	"github.com/gin-gonic/gin"
-	"github.com/yourname/project/internal/domain"
-	"github.com/yourname/project/pkg/response"
+	"github.com/iqbal2604/backend/internal/domain"
+	"github.com/iqbal2604/backend/pkg/response"
 )
 
 type ItemHandler struct {

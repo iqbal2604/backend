@@ -4,12 +4,12 @@ import (
 	"log"
 
 	"github.com/gin-gonic/gin"
-	"github.com/yourname/project/config"
-	handler "github.com/yourname/project/internal/handler/http"
-	"github.com/yourname/project/internal/middleware"
-	postgresRepo "github.com/yourname/project/internal/repository/postgres"
-	"github.com/yourname/project/internal/usecase"
-	"github.com/yourname/project/pkg/database"
+	"github.com/iqbal2604/backend/config"
+	handler "github.com/iqbal2604/backend/internal/handler/http"
+	"github.com/iqbal2604/backend/internal/middleware"
+	postgresRepo "github.com/iqbal2604/backend/internal/repository/postgres"
+	"github.com/iqbal2604/backend/internal/usecase"
+	"github.com/iqbal2604/backend/pkg/database"
 )
 
 func main() {

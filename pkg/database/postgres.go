@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"log"
 
+	"github.com/iqbal2604/backend/config"
 	"github.com/jmoiron/sqlx"
 	_ "github.com/lib/pq"
-	"github.com/yourname/project/config"
 )
 
 func NewPostgresDB(cfg *config.Config) *sqlx.DB {

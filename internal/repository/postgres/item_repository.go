@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
+	"github.com/iqbal2604/backend/internal/domain"
 	"github.com/jmoiron/sqlx"
-	"github.com/yourname/project/internal/domain"
 )
 
 type itemRepository struct {
