@@ -24,20 +24,20 @@ func Load() *Config {
 	}
 
 	return &Config{
-		DBHost:     getEnv("DB_HOST", "localhost"),
-		DBPort:     getEnv("DB_PORT", "5432"),
-		DBUser:     getEnv("DB_USER", "postgres"),
-		DBPassword: getEnv("DB_PASSWORD", "postgres"),
-		DBName:     getEnv("DB_NAME", "mydb"),
-		DBSSLMode:  getEnv("DB_SSLMODE", "disable"),
-		AppPort:    getEnv("APP_PORT", "8080"),
-		AppEnv:     getEnv("APP_ENV", "development"),
+		DBHost:     getEnv("DB_HOST"),
+		DBPort:     getEnv("DB_PORT"),
+		DBUser:     getEnv("DB_USER"),
+		DBPassword: getEnv("DB_PASSWORD"),
+		DBName:     getEnv("DB_NAME"),
+		DBSSLMode:  getEnv("DB_SSLMODE"),
+		AppPort:    getEnv("APP_PORT"),
+		AppEnv:     getEnv("APP_ENV"),
 	}
 }
 
-func getEnv(key, fallback string) string {
+func getEnv(key string) string {
 	if val := os.Getenv(key); val != "" {
 		return val
 	}
-	return fallback
+	return key
 }
